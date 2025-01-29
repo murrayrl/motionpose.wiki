@@ -33,6 +33,7 @@ We also had to move to python 3.11, an older version, as the pyopengl library wo
 
 Stereolab's skeleton tracking uses a combination of pyopengl and opencv to provide a 2D view of the skeleton through the camera and a 3D view that is rendered without the camera included.
 
+![407525125-be4a8a0f-f3d4-4918-a6df-4f435302d011](https://github.com/user-attachments/assets/910e8d94-d716-442a-ace6-d488cb0565fc)
 
 ## Art Integration
 
@@ -41,6 +42,7 @@ With the foundation of skeleton tracking being laid we now are able to start dev
 We imagine that motionpose 2i will be used as a tool by artists, allowing them to create scenes with their movement controlling it. Because of this we want to put the control in the hands of the user, not the code. This means that we do not want users to run code manually through vscode or any other IDE.
 
 ## Packaging the program
+
 
 Details regarding packaging
 
