@@ -18,4 +18,6 @@ Setting Up Isadora:
 
 4. Set the base channels to be 1 and 5 on the two multi-listeners. Also set the number of channels to be 4. 
 
+
+
 # Isadora Tips and Tricks
