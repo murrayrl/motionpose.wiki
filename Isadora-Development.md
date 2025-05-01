@@ -5,8 +5,8 @@ We have a license to use Isadora 3.2.6
 
 Currently, we only have Isadora installed on the left computer in the lab.
 
-# Setting Up Isadora
-The following are instructions to set up Isadora to capture the x and y coordinates of up to two people's left and right shoulders. To add more people or alter the key points tracked, follow the same procedure but alter the number of channels of the OSC listener and the stream settings. There are no edits to the code necessary.
+# Setting Up Isadora with Key Points
+The following are instructions to set up a new Isadora workspace to work with the Isadora branch of our code. To add more people or alter the key points tracked, follow the same procedure but alter the number of channels of the OSC listener and the stream settings. There are no edits to the code necessary.
 
 Setting Up Isadora: 
 
@@ -18,6 +18,18 @@ Setting Up Isadora:
 
 4. Set the base channels to be 1 and 5 on the two multi-listeners. Also set the number of channels to be 4. 
 
+![Screenshot 2025-05-01 161313](https://github.com/user-attachments/assets/ead41760-5a7f-449c-a671-09a708539da0)
 
+5. Click on Communications and then Stream Setup (or use ctrl+9). Select 'Open Sound Control' in the 'Stream Select' field. Also select the Auto-Detect Input box. 
+
+6. Channels can be added using the '+' button on the bottom left corner. Add 8 channels (2 for each keypoint) and number them from 1-8. Less channels can be used if only a few keypoints are to be detected. 
+
+7. Enter '/isadora-multi/1/[keypoint name]' in the stream address field for the first 4 channels and '/isadora-multi/2/[keypoint_name]/p[1/2]' for the next 4 channels in order as shown in the picture below: 
+
+![Screenshot 2025-05-01 161503](https://github.com/user-attachments/assets/d8970e09-44cf-4505-8d8b-3004fba2fa66)
+
+8. Once all the stream addresses have been set up, click OK. 
+
+9. Run the program as you normally would. All x coordinates are sent to OSC Multi Listener 1, and all y coordinates are sent to OSC Multi Listener 2. 
 
 # Isadora Tips and Tricks
