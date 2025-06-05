@@ -8,7 +8,7 @@ Currently, we only have Isadora installed on the left computer in the lab.
 # Running Isadora with our code
 To run Isadora with our code to capture keypoints, follow these instructions:
 
-1. Make sure Isadora is closed, and open VS Code. Make sure VS Code is open to the Isadora branch, it will say "isadora" in the bottom left corner. If it is not open to the branch, click on the word in the corner and then click on the isadora branch. If there is no word in the bottom left corner, go to File>Open Recent>C:\Users\Purdu\motionpose.
+1. Make sure Isadora is closed, and open VS Code. If it opens multiple windows, you can close the "welcome" window. Make sure VS Code is open to the Isadora branch, it will say "isadora" in the bottom left corner. If it is not open to the branch, click on the word in the corner and then click on the isadora branch. If there is no word in the bottom left corner, go to File>Open Recent>C:\Users\Purdu\motionpose.
 
 TBC
 
