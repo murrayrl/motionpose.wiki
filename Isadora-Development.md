@@ -20,7 +20,7 @@ To run Isadora with our code to capture keypoints, follow these instructions:
 
 6. The program will buffer and may give an error message in the terminal, but the execution was successful if an image window titled "YOLO Pose Estimation" appears and shows the video input. The program is now tracking your key points.
 
-7. You may now open Isadora. If prompted, select to disable update checks. Your Isadora should automatically be receiving coordinates, though if the project has not started running you may press the space button to run the next scene.
+7. You may now open Isadora. If prompted, select to disable update checks. Your Isadora should automatically be receiving coordinates through any OSC listeners you have set up. If the project has not started running you may press the space button to run the next scene.
 
 8. When you are finished working, you may save and close all windows. You must close the VS Code window before the video input window, otherwise it will keep popping up.
 
