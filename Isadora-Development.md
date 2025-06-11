@@ -59,7 +59,7 @@ To reduce the number of messy connections, it is highly recommended to utilize g
 
 
 ## Identifying an Empty Frame
-To determine when there is nobody in frame, simply use a 'Trigger Delay' actor to send a trigger when it has been X amount of time since a value has been updated. This works because when a key point is no longer detected, the value will not be updated. In the example below, when it has been two seconds since the person 1 left shoulder x-coordinate has been updated, a trigger will be sent to move to the next scene.
+To determine when there is nobody in frame, simply use a 'Trigger Delay' actor to send a trigger when it has been X amount of time since a value has been updated. This works because every time the value is updated the delay timer will be reset, but when a key point is no longer detected, the value will not be updated. In the example below, when it has been two seconds since the person 1 left shoulder x-coordinate has been updated, a trigger will be sent to move to the next scene.
 
 ![image](https://github.com/user-attachments/assets/d8eca990-ff42-4a28-bf46-1d6ebd60d24a)
 
