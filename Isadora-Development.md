@@ -51,7 +51,7 @@ Setting Up Isadora:
 
 9. Run the program as you normally would. All x coordinates are sent to OSC Multi Listener 1, and all y coordinates are sent to OSC Multi Listener 2. 
 
-# Important Actors
+# Important Actors and Processes
 ## Setting and Getting Global Values
 To reduce the number of messy connections, it is highly recommended to utilize global values for storing coordinate points. You may set multiple values under one value name, as long as the "values" and "outputs" values are the same for the setting and getting actors. The following example sets the x and y coordinates of person 1's left shoulder under the name "p1LShoulder," and then uses the x value as the frequency for a tone generator.
 
