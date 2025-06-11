@@ -8,9 +8,21 @@ Currently, we only have Isadora installed on the left computer in the lab.
 # Running Isadora with our code
 To run Isadora with our code to capture keypoints, follow these instructions:
 
-1. Make sure Isadora is closed, and open VS Code. If it opens multiple windows, you can close the "welcome" window. Make sure VS Code is open to the Isadora branch, it will say "isadora" in the bottom left corner. If it is not open to the branch, click on the word in the corner and then click on the isadora branch. If there is no word in the bottom left corner, go to File>Open Recent>C:\Users\Purdu\motionpose.
+1. Make sure Isadora is closed, and open VS Code. If it opens multiple windows, you can close the "welcome" window. 
 
-TBC
+2. Make sure VS Code is open to the Isadora branch, it will say "isadora" in the bottom left corner. If it is not open to the branch, click on the word in the corner and then click on the isadora branch. If there is no word in the bottom left corner and you are on the lab computer, go to File>Open Recent>C:\Users\Purdu\motionpose.
+
+3. Click the three dots at the top of the screen and select Terminal > New Terminal.
+
+4. Type "python ws_server.py" into this terminal and press enter. If this is successful, a message will appear confirming a WebSocket server has been started.
+
+5. Create another new terminal and enter "python main.py"
+
+6. The program will buffer and may give an error message in the terminal, but the execution was successful if an image window titled "YOLO Pose Estimation" appears and shows the video input. The program is now tracking your key points.
+
+7. You may now open Isadora. If prompted, select to disable update checks. Your Isadora should automatically be receiving coordinates, though if the project has not started running you may press the space button to run the next scene.
+
+8. When you are finished working, you may save and close all windows. You must close the VS Code window before the video input window, otherwise it will keep popping up.
 
 # Setting Up Isadora with Key Points
 The following are instructions to set up a new Isadora workspace to work with the Isadora branch of our code. To add more people or alter the key points tracked, follow the same procedure but alter the number of channels of the OSC listener and the stream settings. There are no edits to the code necessary.
