@@ -53,7 +53,14 @@ Setting Up Isadora:
 
 # Important Actors
 ## Setting and Getting Global Values
-To reduce the number of messy connections, it is highly recommended to utilize global values for storing coordinate points. You may set multiple values under one value name. The following example sets the x and y coordinates of person 1's left shoulder under the name "p1LShoulder," and then uses the x value as the frequency for a tone generator.
+To reduce the number of messy connections, it is highly recommended to utilize global values for storing coordinate points. You may set multiple values under one value name, as long as the "values" and "outputs" values are the same for the setting and getting actors. The following example sets the x and y coordinates of person 1's left shoulder under the name "p1LShoulder," and then uses the x value as the frequency for a tone generator.
+
 ![image](https://github.com/user-attachments/assets/05757a9e-9a74-4429-8dc9-503af99d83f9)
+
+
+## Identifying an Empty Frame
+To determine when there is nobody in frame, simply use a 'Trigger Delay' actor to send a trigger when it has been X amount of time since a value has been updated. This works because when a key point is no longer detected, the value will not be updated. In the example below, when it has been two seconds since the person 1 left shoulder x-coordinate has been updated, a trigger will be sent to move to the next scene.
+
+![image](https://github.com/user-attachments/assets/d8eca990-ff42-4a28-bf46-1d6ebd60d24a)
 
  
