@@ -7,7 +7,7 @@ Currently, we only have Isadora installed on one computer in the lab.
 
 If you have more questions, feel free to contact Marisa at fredric2@purdue.edu
 
-# Running Isadora with our code
+# Running Isadora With Our Code
 To run Isadora with our code to capture keypoints, follow these instructions:
 
 1. Make sure Isadora is closed, and open VS Code. If it opens multiple windows, you can close the "welcome" window. 
@@ -26,7 +26,7 @@ To run Isadora with our code to capture keypoints, follow these instructions:
 
 8. When you are finished working, you may save and close all windows. You must close the VS Code window before the video input window, otherwise it will keep popping up.
 
-# Setting Up Isadora with Key Points
+# Setting Up Isadora With Key Points
 The following are instructions to set up a new Isadora workspace to work with the Isadora branch of our code. To add more people or alter the key points tracked, follow the same procedure but alter the number of channels of the OSC listener and the stream settings. There are no edits to the code necessary.
 
 Setting Up Isadora: 
