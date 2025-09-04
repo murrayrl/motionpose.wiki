@@ -1,11 +1,11 @@
 # Downloading Our Code Onto Your Computer
-**Our current code is not up to date for the newest versions of Python and Websocket. If you want to view these visuals, you will have to edit the code or run with a different version of Python.**
 
 ## Cloning GitHub
 1. Download and open VS Code.
 2. Within VS Code, navigate to "Source Control" on the left bar, download Git if needed.
 3. Click "Clone Git Repository" and enter the url 'https://github.com/michael01890/motionpose'
 4. Select where to clone the file to!
+5. Ensure that you downgrade/install the websocket library to version 10.4
 
 # Running The Code
 ## If you are working with Isadora, see instructions [here.](https://github.com/murrayrl/motionpose/wiki/Isadora-Development#running-isadora-with-our-code)
