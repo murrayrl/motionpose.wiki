@@ -59,7 +59,7 @@ python pose_main.py
 
 **5. Integrate with Isadora or Other Art Tools**
 
-**Motion data is transmitted over Open Sound Control (OSC) to external programs such as Isadora for projection mapping or multimedia effects.**
+**Motion data is transmitted over Open Sound Control (OSC) to external programs such as Isadora for projection mapping or multimedia effects.(This is a current ongoing feature we are working on; it might not be working for now.)**
 
 - To start OSC server:
 
@@ -71,7 +71,7 @@ python osc_server.py
 
 **To make it easier for collaborators to test our motion-capture system without needing physical access to the Raspberry Pi, we use Raspberry Pi Connect, a secure remote-access service provided by Raspberry Pi. With Connect enabled, you can open a browser or use the mobile app to control the Pi 5 and run our code.**
 
-1. Enable Raspberry Pi Connect on the Pi
+1. Enable Raspberry Pi Connect on the Pi (For Testing on our existing system, this step can be skipped since it's already enabled on our system.)
 
 - On your Raspberry Pi 5, open the Raspberry Pi Configuration tool.
 
@@ -87,9 +87,9 @@ Then go to Interface Options → Raspberry Pi Connect → Enable.
 
 2. Link the Pi to Your Raspberry Pi Account
 
-- Sign in with your Raspberry Pi ID (create one if you don’t already have it).
+- > Sign in with your Raspberry Pi ID (create one if you don’t already have it).
 
-- Once linked, the Pi will appear in your Raspberry Pi Connect dashboard.
+- > Once linked, the Pi will appear in your Raspberry Pi Connect dashboard.
 
 3. Access the Pi Remotely
 
