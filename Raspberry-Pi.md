@@ -30,39 +30,42 @@ To run our motion-capture Python pipeline on the Raspberry Pi 5, follow these in
 
 **3. Set Up the Environment**
 
-**Install dependencies:**
+- Install dependencies:
 
 ```
 sudo apt install python3-picamera2 python3-numpy python3-pygame ffmpeg
 pip install python-osc
 ```
 
-Confirm the camera is detected with:
+- Confirm the camera is detected with:
 
 ```
 libcamera-hello
 ```
 
-# Run the Motion Capture
+**4. Run the Motion Capture**
 
-Start the pose estimation demo:
+- Start the pose estimation demo:
 
+```
 python pose_main.py
+```
 
+- A video window should appear, showing skeletal pose estimation from the AI Camera.
 
-A video window should appear, showing skeletal pose estimation from the AI Camera.
+- The program generates real-time audio feedback (via pygame) based on body position, and draws **2D projection traces**.
 
-The program generates real-time audio feedback (via pygame) based on body position, and draws 2D projection traces.
+5. Integrate with Isadora or Other Art Tools
 
-Integrate with Isadora or Other Art Tools
+**Motion data is transmitted over Open Sound Control (OSC) to external programs such as Isadora for projection mapping or multimedia effects.**
 
-Motion data is transmitted over Open Sound Control (OSC) to external programs such as Isadora for projection mapping or multimedia effects.
+- To start OSC server:
 
-To start OSC server:
-
+```
 python osc_server.py
+```
 
-Setting Up the Raspberry Pi for Motion Capture
+# Setting Up the Raspberry Pi for Motion Capture
 
 To prepare a fresh Pi 5 system for motion-capture development:
 
