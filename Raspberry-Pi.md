@@ -11,34 +11,44 @@ for detailed OS installation and configuration.
 
 To run our motion-capture Python pipeline on the Raspberry Pi 5, follow these instructions:
 
-1. Prepare the Raspberry Pi 5
+**1. Prepare the Raspberry Pi 5**
 
-Install Raspberry Pi OS (Bookworm or later) and update system packages.
+- Install Raspberry Pi OS (Bookworm or later) and update system packages.
 
-Ensure libcamera, picamera2, and Python 3.11+ are installed.
+- Ensure libcamera, picamera2, and Python 3.11+ are installed.
 
-Refer to the [Raspberry Pi Camera Software Guide](https://www.raspberrypi.com/documentation/computers/camera_software.html).
+- Refer to the [Raspberry Pi Camera Software Guide](https://www.raspberrypi.com/documentation/computers/camera_software.html).
 
-2. Connect Hardware
+**2. Connect Hardware**
 
-Attach the AI HAT 26 TOPS accelerator to the Pi 5.
+- Attach the AI HAT 26 TOPS accelerator to the Pi 5.
 
-Connect the AI Camera SC1174 via ribbon cable.
+- Connect the AI Camera SC1174 via ribbon cable.
 
-Secure the system in a 3D-printed housing for portability
+- Secure the system in a 3D-printed housing for portability
 
 
-3. Set Up the Environment
+**3. Set Up the Environment**
 
-Install dependencies:
+**Install dependencies:**
+
+
+
 
 sudo apt install python3-picamera2 python3-numpy python3-pygame ffmpeg
 pip install python-osc
 
 
+
+
 Confirm the camera is detected with:
 
+
+
+
 libcamera-hello
+
+
 
 
 # Run the Motion Capture
