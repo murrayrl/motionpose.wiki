@@ -32,24 +32,16 @@ To run our motion-capture Python pipeline on the Raspberry Pi 5, follow these in
 
 **Install dependencies:**
 
-
-
-
+'''
 sudo apt install python3-picamera2 python3-numpy python3-pygame ffmpeg
 pip install python-osc
-
-
-
+'''
 
 Confirm the camera is detected with:
 
-
-
-
+'''
 libcamera-hello
-
-
-
+'''
 
 # Run the Motion Capture
 
