@@ -55,7 +55,7 @@ python pose_main.py
 
 - The program generates real-time audio feedback (via pygame) based on body position, and draws **2D projection traces**.
 
-5. Integrate with Isadora or Other Art Tools
+**5. Integrate with Isadora or Other Art Tools**
 
 **Motion data is transmitted over Open Sound Control (OSC) to external programs such as Isadora for projection mapping or multimedia effects.**
 
