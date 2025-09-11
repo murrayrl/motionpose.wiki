@@ -87,9 +87,9 @@ Then go to Interface Options → Raspberry Pi Connect → Enable.
 
 2. Link the Pi to Your Raspberry Pi Account
 
-- > Sign in with your Raspberry Pi ID (create one if you don’t already have it).
+> - Sign in with your Raspberry Pi ID (create one if you don’t already have it).
 
-- > Once linked, the Pi will appear in your Raspberry Pi Connect dashboard.
+> - Once linked, the Pi will appear in your Raspberry Pi Connect dashboard.
 
 3. Access the Pi Remotely
 
