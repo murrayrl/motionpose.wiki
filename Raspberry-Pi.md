@@ -7,7 +7,7 @@ Our goal is to make the system portable, cost-effective, and accessible for arti
 If you are new to Raspberry Pi setup, please refer to the official Raspberry Pi documentation
 for detailed OS installation and configuration.
 
-#Running Motion Capture with Our Code
+# Running Motion Capture with Our Code
 
 To run our motion-capture Python pipeline on the Raspberry Pi 5, follow these instructions:
 
@@ -41,7 +41,7 @@ Confirm the camera is detected with:
 libcamera-hello
 
 
-#Run the Motion Capture
+# Run the Motion Capture
 
 Start the pose estimation demo:
 
@@ -105,7 +105,7 @@ VNC problems: Verify firewall settings to enable connections.
 
 Performance risks: Measure latency, ensure Pi cooling, and optimize code.
 
-#Prototype Build
+# Prototype Build
 Bill of Materials (BOM)
 
 Raspberry Pi 5 (16 GB, RP5-16GB)
@@ -134,7 +134,7 @@ Integration with OSC and Isadora.
 
 Corrective actions include adjusting software pipelines, optimizing ML inference, and improving 3D-printed housing.
 
-#Project Summary
+# Project Summary
 
 The Pi 5 with AI HAT and SC1174 camera successfully replicates motion capture functionality normally requiring expensive desktop GPUs.
 
@@ -142,7 +142,7 @@ The system is portable, cost-efficient, and artist-friendly.
 
 Next steps: refining OSC-Isadora integration, testing multi-camera setups, and developing a full artist dashboard.
 
-#References
+# References
 
 Raspberry Pi Documentation: [Camera Software](https://www.raspberrypi.com/documentation/computers/camera_software.html)
 
