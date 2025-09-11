@@ -1,7 +1,189 @@
-# Raspberry Pi 5 (AI HAT+ 26 & AI Camera SC1174) Top Info
+Machine Learning in Motion – Raspberry Pi 5 with AI HAT and AI Camera
 
-<img width="773" height="443" alt="Screenshot 2025-09-11 025849" src="https://github.com/user-attachments/assets/0892da2e-c01b-4ead-a6df-48257276ba21" />
+This project demonstrates how to use a Raspberry Pi 5 with the AI HAT (26 TOPS) and Raspberry Pi AI Camera SC1174 to create a motion-capture environment. The captured motion is processed in Python, projected into 2D visual art, and combined with music interaction.
 
-# Running Isadora With Our Code
-To run Isadora with our code to capture keypoints, follow these instructions:
-<img width="773" height="443" alt="Screenshot 2025-09-11 025849" src="https://github.com/user-attachments/assets/0892da2e-c01b-4ead-a6df-48257276ba21" />
+Our goal is to make the system portable, cost-effective, and accessible for artists to integrate into their interactive installations
+
+Gate 3 Technical Report
+
+.
+
+If you are new to Raspberry Pi setup, please refer to the official Raspberry Pi documentation
+ for detailed OS installation and configuration.
+
+Running Motion Capture with Our Code
+
+To run our motion-capture Python pipeline on the Raspberry Pi 5, follow these instructions:
+
+Prepare the Raspberry Pi 5
+
+Install Raspberry Pi OS (Bookworm or later) and update system packages.
+
+Ensure libcamera, picamera2, and Python 3.11+ are installed.
+
+Refer to the [Raspberry Pi Camera Software Guide](https://www.raspberrypi.com/documentation/computers/camera_software.html)
+.
+
+Connect Hardware
+
+Attach the AI HAT 26 TOPS accelerator to the Pi 5.
+
+Connect the AI Camera SC1174 via ribbon cable.
+
+Secure the system in a 3D-printed housing for portability
+
+Gate 3 Technical Report
+
+.
+
+Set Up the Environment
+
+Install dependencies:
+
+sudo apt install python3-picamera2 python3-numpy python3-pygame ffmpeg
+pip install python-osc
+
+
+Confirm the camera is detected with:
+
+libcamera-hello
+
+
+Run the Motion Capture
+
+Start the pose estimation demo:
+
+python pose_main.py
+
+
+A video window should appear, showing skeletal pose estimation from the AI Camera.
+
+The program generates real-time audio feedback (via pygame) based on body position, and draws 2D projection traces
+
+Gate 3 Technical Report
+
+.
+
+Integrate with Isadora or Other Art Tools
+
+Motion data is transmitted over Open Sound Control (OSC) to external programs such as Isadora for projection mapping or multimedia effects
+
+Gate 3 Technical Report
+
+.
+
+To start OSC server:
+
+python osc_server.py
+
+Setting Up the Raspberry Pi for Motion Capture
+
+To prepare a fresh Pi 5 system for motion-capture development:
+
+Enable Remote Access
+
+Configure SSH or VNC to allow remote debugging
+
+Gate 3 Technical Report
+
+.
+
+If Ethernet IP changes after reboot, consider using a static IP.
+
+Install Machine Learning Support
+
+Use Picamera2 with IMX500 pose estimation.
+
+Ensure dependencies for ML inference are installed (included in Pi Camera AI stack).
+
+Housing and Mounting
+
+Use a 3D-printed modular case for the Pi, HAT, and camera.
+
+Includes swivel arm and locknut mechanism for adjustable positioning
+
+Gate 3 Technical Report
+
+.
+
+Important Components and Processes
+Motion-Based Audio & Visual Interaction
+
+Pose Estimation (IMX500 + Picamera2): Tracks body joints in real time.
+
+Audio Engine (pygame): Adjusts pitch and volume based on body movement.
+
+2D Projection Traces: Draws skeletal trails to enhance artistic expression
+
+Gate 3 Technical Report
+
+.
+
+OSC Integration
+
+Motion coordinates are sent to Isadora or other multimedia tools via OSC.
+
+Artists can map body movement to visuals, lights, or sound effects.
+
+Risk Mitigation
+
+Ethernet & SSH issues: Document IP addresses and set static IPs if needed.
+
+VNC problems: Verify firewall settings to enable connections.
+
+Performance risks: Measure latency, ensure Pi cooling, and optimize code
+
+Gate 3 Technical Report
+
+.
+
+Prototype Build
+Bill of Materials (BOM)
+
+Gate 3 Technical Report
+
+Raspberry Pi 5 (16 GB, RP5-16GB)
+
+AI HAT+ (SC1791+SC1148)
+
+Raspberry Pi AI Camera SC1174
+
+3D-printed modular housing (PETG)
+
+Custom rotating arm with locknut
+
+Misc. screws, connectors
+
+Fabrication is done using 3D printing with PETG filament for durability. Future iterations may use injection molding or cast aluminum for mass production.
+
+Prototype Testing & Evaluation
+
+Testing focuses on:
+
+Pose estimation accuracy (joint detection, frame rate stability).
+
+Latency between motion and audio/visual response.
+
+Integration with OSC and Isadora.
+
+Corrective actions include adjusting software pipelines, optimizing ML inference, and improving 3D-printed housing
+
+Gate 3 Technical Report
+
+.
+
+Project Summary
+
+The Pi 5 with AI HAT and SC1174 camera successfully replicates motion capture functionality normally requiring expensive desktop GPUs.
+
+The system is portable, cost-efficient, and artist-friendly.
+
+Next steps: refining OSC-Isadora integration, testing multi-camera setups, and developing a full artist dashboard.
+
+References
+
+Raspberry Pi Documentation: [Camera Software](https://www.raspberrypi.com/documentation/computers/camera_software.html)
+
+Raspberry Pi GitHub: [Picamera2](https://github.com/raspberrypi/picamera2)
+
+Gate 3 Technical Report, Machine Learning in Motion (2025)
