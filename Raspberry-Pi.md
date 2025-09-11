@@ -87,6 +87,14 @@ Then go to Interface Options → Raspberry Pi Connect → Enable.
 
 2. Link the Pi to Your Raspberry Pi Account
 
+For VIP and Capstone members in the MLM team, sign in using the account below:
+
+```
+remote desktop account details (rpi_connect)
+purduevip@outlook.com
+raspberrypi@2024
+```
+
 > - Sign in with your Raspberry Pi ID (create one if you don’t already have it).
 
 > - Once linked, the Pi will appear in your Raspberry Pi Connect dashboard.
