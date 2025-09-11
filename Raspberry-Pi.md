@@ -69,23 +69,23 @@ python osc_server.py
 
 To prepare a fresh Pi 5 system for motion-capture development:
 
-Enable Remote Access
+1. Enable Remote Access
 
-Configure SSH or VNC to allow remote debugging.
+- Configure SSH or VNC to allow remote debugging.
 
-If Ethernet IP changes after reboot, consider using a static IP.
+- If Ethernet IP changes after reboot, consider using a static IP.
 
-Install Machine Learning Support
+2. Install Machine Learning Support
 
-Use Picamera2 with IMX500 pose estimation.
+- Use Picamera2 with IMX500 pose estimation.
 
-Ensure dependencies for ML inference are installed (included in Pi Camera AI stack).
+- Ensure dependencies for ML inference are installed (included in Pi Camera AI stack).
 
-Housing and Mounting
+3. Housing and Mounting
 
-Use a 3D-printed modular case for the Pi, HAT, and camera.
+- Use a 3D-printed modular case for the Pi, HAT, and camera.
 
-Includes swivel arm and locknut mechanism for adjustable positioning.
+- Includes swivel arm and locknut mechanism for adjustable positioning.
 
 Important Components and Processes
 Motion-Based Audio & Visual Interaction
