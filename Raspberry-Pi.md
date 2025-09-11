@@ -73,57 +73,63 @@ python osc_server.py
 
 1. Enable Raspberry Pi Connect on the Pi
 
-On your Raspberry Pi 5, open the Raspberry Pi Configuration tool.
+- On your Raspberry Pi 5, open the Raspberry Pi Configuration tool.
 
-Navigate to Interfaces → enable Raspberry Pi Connect.
+- Navigate to Interfaces → enable Raspberry Pi Connect.
 
-Alternatively, run the following in terminal:
+- Alternatively, run the following in the terminal:
 
+```
 sudo raspi-config
-
+```
 
 Then go to Interface Options → Raspberry Pi Connect → Enable.
 
 2. Link the Pi to Your Raspberry Pi Account
 
-Sign in with your Raspberry Pi ID (create one if you don’t already have it).
+- Sign in with your Raspberry Pi ID (create one if you don’t already have it).
 
-Once linked, the Pi will appear in your Raspberry Pi Connect dashboard
-.
+- Once linked, the Pi will appear in your Raspberry Pi Connect dashboard.
 
 3. Access the Pi Remotely
 
-From your browser, go to the Connect dashboard and select the registered Raspberry Pi 5.
+- From your browser, go to the Connect dashboard and select the registered Raspberry Pi 5.
 
-You will see a remote desktop window for the Pi, giving you full control as if you were using a monitor and keyboard.
+- You will see a remote desktop window for the Pi, giving you full control as if you were using a monitor and keyboard.
 
 4. Run Our Motion Capture Code
 
-Once you’re connected to the Pi desktop:
+- Once you’re connected to the Pi desktop:
 
-Open Terminal inside the remote session.
+- Open Terminal inside the remote session.
 
-Navigate to the project directory:
-
-```
-cd ~/MLM-motion
-```
-
-Start the pose estimation pipeline:
+**Navigate to the project directory:**
 
 ```
-python pose_main.py
+cd JG_pose/
+```
+
+**Enable the Hailort environment with our custom command to run the code in AI HAT:**
+
+```
+hailo_examples
+```
+
+**Start the pose estimation pipeline:**
+
+```
+python3 TEST.py --input rpi
 ```
 
 You should see the camera window and hear audio feedback streamed from the Pi.
 
 5. Why Use Raspberry Pi Connect?
 
-No local setup required: Collaborators can test our system directly on the Pi hardware.
+- **No local setup required:** Collaborators can test our system directly on the Pi hardware.
 
-Cross-platform: Works from a browser, mobile device, or another desktop.
+- **Cross-platform:** Works from a browser, mobile device, or another desktop.
 
-Secure: Encrypted connections through Raspberry Pi’s servers.
+- **Secure:** Encrypted connections through Raspberry Pi’s servers.
 
 # Setting Up the Raspberry Pi for Motion Capture
 
