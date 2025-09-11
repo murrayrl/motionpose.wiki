@@ -1,4 +1,4 @@
-#Machine Learning in Motion – Raspberry Pi 5 with AI HAT and AI Camera
+# Machine Learning in Motion – Raspberry Pi 5 with AI HAT and AI Camera
 
 This project demonstrates how to use a Raspberry Pi 5 with the AI HAT (26 TOPS) and Raspberry Pi AI Camera SC1174 to create a motion-capture environment. The captured motion is processed in Python, projected into 2D visual art, and combined with music interaction.
 
