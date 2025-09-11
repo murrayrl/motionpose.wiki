@@ -94,6 +94,7 @@ remote desktop account details (rpi_connect)
 purduevip@outlook.com
 raspberrypi@2024
 ```
+> For people who are creating their own system: 
 
 > - Sign in with your Raspberry Pi ID (create one if you don’t already have it).
 
