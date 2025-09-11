@@ -87,8 +87,6 @@ Then go to Interface Options → Raspberry Pi Connect → Enable.
 
 2. Link the Pi to Your Raspberry Pi Account
 
-<img width="1386" height="417" alt="Screenshot 2025-09-11 162019" src="https://github.com/user-attachments/assets/8dd0d13c-75d3-4bb8-bb18-c694373e5ea7" />
-
 For VIP and Capstone members in the MLM team, sign in using the account below:
 
 ```
@@ -97,21 +95,31 @@ purduevip@outlook.com
 raspberrypi@2024
 ```
 
-<img width="1350" height="642" alt="Screenshot 2025-09-11 162116" src="https://github.com/user-attachments/assets/f096b2d5-c04b-426a-88d7-39bccaa28ae4" />
-
-**Once you get into our MLM account, choose the mlm_pi for now, connect via screen sharing so you can see the monitor. **
-
 > For people who are creating their own system: 
 
 > - Sign in with your Raspberry Pi ID (create one if you don’t already have it).
 
 > - Once linked, the Pi will appear in your Raspberry Pi Connect dashboard.
 
+<img width="1386" height="417" alt="Screenshot 2025-09-11 162019" src="https://github.com/user-attachments/assets/8dd0d13c-75d3-4bb8-bb18-c694373e5ea7" />
+
 3. Access the Pi Remotely
 
 - From your browser, go to the Connect dashboard and select the registered Raspberry Pi 5.
 
+[[text](url)](https://connect.raspberrypi.com/sign-in)
+
+```
+remote desktop account details (rpi_connect)
+purduevip@outlook.com
+raspberrypi@2024
+```
+
 - You will see a remote desktop window for the Pi, giving you full control as if you were using a monitor and keyboard.
+
+<img width="1350" height="642" alt="Screenshot 2025-09-11 162116" src="https://github.com/user-attachments/assets/f096b2d5-c04b-426a-88d7-39bccaa28ae4" />
+
+**Once you get into our MLM account, choose the mlm_pi for now, connect via screen sharing so you can see the monitor. **
 
 4. Run Our Motion Capture Code
 
