@@ -1,11 +1,7 @@
-# Isadora Info
-Isadora is an application that allows the modulation of video and audio based on our key point coordinates.
+# Raspberry Pi 5 (AI HAT+ 26 & AI Camera SC1174) Top Info
 
-We have a license to use Isadora 3.2.6
-
-Currently, we only have Isadora installed on one computer in the lab.
-
-If you have more questions, feel free to contact Marisa at fredric2@purdue.edu
+<img width="773" height="443" alt="Screenshot 2025-09-11 025849" src="https://github.com/user-attachments/assets/0892da2e-c01b-4ead-a6df-48257276ba21" />
 
 # Running Isadora With Our Code
 To run Isadora with our code to capture keypoints, follow these instructions:
+<img width="773" height="443" alt="Screenshot 2025-09-11 025849" src="https://github.com/user-attachments/assets/0892da2e-c01b-4ead-a6df-48257276ba21" />
