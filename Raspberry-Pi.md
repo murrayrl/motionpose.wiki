@@ -101,13 +101,13 @@ raspberrypi@2024
 
 > - Once linked, the Pi will appear in your Raspberry Pi Connect dashboard.
 
-<img width="1386" height="417" alt="Screenshot 2025-09-11 162019" src="https://github.com/user-attachments/assets/8dd0d13c-75d3-4bb8-bb18-c694373e5ea7" />
+<img width="1386" height="250" alt="Screenshot 2025-09-11 162019" src="https://github.com/user-attachments/assets/8dd0d13c-75d3-4bb8-bb18-c694373e5ea7" />
 
 3. Access the Pi Remotely
 
 - From your browser, go to the Connect dashboard and select the registered Raspberry Pi 5.
 
-[[text](url)](https://connect.raspberrypi.com/sign-in)
+[[Raspberry Connect browser](https://connect.raspberrypi.com/sign-in)]
 
 ```
 remote desktop account details (rpi_connect)
@@ -117,7 +117,7 @@ raspberrypi@2024
 
 - You will see a remote desktop window for the Pi, giving you full control as if you were using a monitor and keyboard.
 
-<img width="1350" height="642" alt="Screenshot 2025-09-11 162116" src="https://github.com/user-attachments/assets/f096b2d5-c04b-426a-88d7-39bccaa28ae4" />
+<img width="1350" height="417" alt="Screenshot 2025-09-11 162116" src="https://github.com/user-attachments/assets/f096b2d5-c04b-426a-88d7-39bccaa28ae4" />
 
 **Once you get into our MLM account, choose the mlm_pi for now, connect via screen sharing so you can see the monitor. **
 
