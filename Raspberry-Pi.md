@@ -87,70 +87,71 @@ To prepare a fresh Pi 5 system for motion-capture development:
 
 - Includes swivel arm and locknut mechanism for adjustable positioning.
 
-Important Components and Processes
-Motion-Based Audio & Visual Interaction
+# Important Components and Processes
+## Motion-Based Audio & Visual Interaction
 
-Pose Estimation (IMX500 + Picamera2): Tracks body joints in real time.
+- Pose Estimation (IMX500 + Picamera2): Tracks body joints in real time.
 
-Audio Engine (pygame): Adjusts pitch and volume based on body movement.
+- Audio Engine (pygame): Adjusts pitch and volume based on body movement.
 
-2D Projection Traces: Draws skeletal trails to enhance artistic expression.
+- 2D Projection Traces: Draws skeletal trails to enhance artistic expression.
 
-OSC Integration
+## OSC Integration
 
-Motion coordinates are sent to Isadora or other multimedia tools via OSC.
+- Motion coordinates are sent to Isadora or other multimedia tools via OSC.
 
-Artists can map body movement to visuals, lights, or sound effects.
+- Artists can map body movement to visuals, lights, or sound effects.
 
-Risk Mitigation
+## Risk Mitigation
 
-Ethernet & SSH issues: Document IP addresses and set static IPs if needed.
+- Ethernet & SSH issues: Document IP addresses and set static IPs if needed.
 
-VNC problems: Verify firewall settings to enable connections.
+- VNC problems: Verify firewall settings to enable connections.
 
-Performance risks: Measure latency, ensure Pi cooling, and optimize code.
+- Performance risks: Measure latency, ensure Pi cooling, and optimize code.
 
 # Prototype Build
-Bill of Materials (BOM)
+## Bill of Materials (BOM)
 
-Raspberry Pi 5 (16 GB, RP5-16GB)
+- Raspberry Pi 5 (16 GB, RP5-16GB)
 
-AI HAT+ (SC1791+SC1148)
+- AI HAT+ (SC1791+SC1148)
 
-Raspberry Pi AI Camera SC1174
+- Raspberry Pi AI Camera SC1174
 
-3D-printed modular housing (PETG)
+- 3D-printed modular housing (PETG)
 
-Custom rotating arm with locknut
+- Custom rotating arm with locknut
 
-Misc. screws, connectors
+- Misc. screws, connectors
 
-Fabrication is done using 3D printing with PETG filament for durability. Future iterations may use injection molding or cast aluminum for mass production.
+**Fabrication is done using 3D printing with PETG filament for durability. Future iterations may use injection molding or cast aluminum for mass production.**
 
-Prototype Testing & Evaluation
+# Prototype Testing & Evaluation
 
-Testing focuses on:
+**Testing focuses on:**
 
-Pose estimation accuracy (joint detection, frame rate stability).
+- Pose estimation accuracy (joint detection, frame rate stability).
 
-Latency between motion and audio/visual response.
+- Latency between motion and audio/visual response.
 
-Integration with OSC and Isadora.
+- Integration with OSC and Isadora.
 
 Corrective actions include adjusting software pipelines, optimizing ML inference, and improving 3D-printed housing.
 
 # Project Summary
 
-The Pi 5 with AI HAT and SC1174 camera successfully replicates motion capture functionality normally requiring expensive desktop GPUs.
+- The Pi 5 with AI HAT and SC1174 camera successfully replicates motion capture functionality normally requiring expensive desktop GPUs.
 
-The system is portable, cost-efficient, and artist-friendly.
+- The system is portable, cost-efficient, and artist-friendly.
 
-Next steps: refining OSC-Isadora integration, testing multi-camera setups, and developing a full artist dashboard.
+- Next steps: refining OSC-Isadora integration, testing multi-camera setups, and developing a full artist dashboard.
 
 # References
 
-Raspberry Pi Documentation: [Camera Software](https://www.raspberrypi.com/documentation/computers/camera_software.html)
+- Raspberry Pi Documentation: [Camera Software](https://www.raspberrypi.com/documentation/computers/camera_software.html)
 
-Raspberry Pi GitHub: [Picamera2](https://github.com/raspberrypi/picamera2)
+- Raspberry Pi GitHub: [Picamera2](https://github.com/raspberrypi/picamera2)
 
-Gate 3 Technical Report, Machine Learning in Motion (2025)
+- Gate 3 Technical Report, Machine Learning in Motion (2025)
+[Gate 3 Technical Report.pdf](https://github.com/user-attachments/files/22270744/Gate.3.Technical.Report.pdf)
