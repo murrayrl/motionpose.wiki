@@ -130,7 +130,7 @@ raspberrypi@2024
 **Navigate to the project directory:**
 
 ```
-cd JG_pose/
+cd JG_POSE/
 ```
 
 **Enable the Hailort environment with our custom command to run the code in AI HAT:**
